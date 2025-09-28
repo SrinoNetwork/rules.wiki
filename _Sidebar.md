@@ -3,3 +3,4 @@
 2. [Regeln](https://github.com/SrinoNetwork/rules/wiki/Regeln)
 
 ## Gamemodes:
+1. [LevelSMP](https://github.com/SrinoNetwork/rules/wiki/LevelSMP)
