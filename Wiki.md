@@ -5,6 +5,12 @@
 Hier findest du allgemeine Information zum ganzen Netzwerk, aber auch Informationen zu einzelnen Gamemodes.
 <br>
 <br>
+🌎 Discord Server: https://discord.gg/srino<br>
+🌎 Online Store: https://shop.srino.xyz/<br>
+🌎 Regelwerk: https://github.com/SrinoNetwork/rules
+
+<br>
+
 ## Was ist SRINO.NET?
 SRINO.NET ist ein __Minecraft Netzwerk__ mit verschiedenen Gamemodes.<br>
 Wir bieten dir ein tolles Spielerlebnis und guten Support.<br><br>
@@ -30,6 +36,8 @@ Auf unser Netzwerk kannst du mit der Java sowie mit der Bedrock Edition beitrete
 🌎 Server-Port: 19132<br>
 🏷️ Servername: Srino.net<br>
 🚀 Empfohlene Minecraft-Version: Neuste Version
-
+<br>
+<br>
+<br>
 Falls du Hilfe beim beitreten benötigst, kannst du dich im Internet informieren,<br>
 oder ein Support Ticket auf unserem Discord-Server öffnen. 
