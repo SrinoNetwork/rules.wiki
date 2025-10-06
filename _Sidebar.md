@@ -4,7 +4,7 @@
 
 ## Global Features
 1. [Economy](https://github.com/SrinoNetwork/rules/wiki/Economy)
-2. [Auktionshaus](https://github.com/SrinoNetwork/rules/wiki/Ah)
+2. [Auktionshaus](https://github.com/SrinoNetwork/rules/wiki/Auktionshaus)
 
 ## Gamemodes:
 1. [LevelSMP](https://github.com/SrinoNetwork/rules/wiki/LevelSMP)
