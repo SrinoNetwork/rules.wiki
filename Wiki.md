@@ -26,16 +26,16 @@ Unser __Support-Team__ sehr engagiert und bietet dir qualitativen Support fast r
 Auf unser Netzwerk kannst du mit der Java sowie mit der Bedrock Edition beitreten. 
 
 ### Java - Edition
-🌎 Serveradresse (IP): Srino.net<br>
-🏷️ Servername: Srino Network<br>
-🚀 Empfohlene Minecraft-Version: 1.21.4<br>
+🌎 Serveradresse (IP): `Srino.net`<br>
+🏷️ Servername: `Srino Network`<br>
+🚀 Empfohlene Minecraft-Version: `1.21.4`<br>
 <br>
 
 ### Bedrock - Edition
-🌎 Serveradresse (IP): Srino.net<br>
-🌎 Server-Port: 19132<br>
-🏷️ Servername: Srino.net<br>
-🚀 Empfohlene Minecraft-Version: Neuste Version
+🌎 Serveradresse (IP): `Srino.net`<br>
+🌎 Server-Port: `19132`<br>
+🏷️ Servername: `Srino.net`<br>
+🚀 Empfohlene Minecraft-Version: `Neuste Version`
 <br>
 <br>
 <br>
