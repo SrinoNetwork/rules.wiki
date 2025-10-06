@@ -20,28 +20,16 @@ Unser __Support-Team__ sehr engagiert und bietet dir qualitativen Support fast r
 Auf unser Netzwerk kannst du mit der Java sowie mit der Bedrock Edition beitreten. 
 
 ### Java - Edition
-
-✅ Zu befolgende Schritte:
-1. Öffnen Sie Ihr Minecraft-Spiel auf einer beliebigen Version 1.20+
-2. Klicken Sie auf „Mehrspieler“
-3. Klicken Sie auf „Server hinzufügen“
-4. Geben Sie in das Textfeld „Serveradresse“ den folgenden Text ein: Srino.net
-5. Klicken Sie auf „Fertig“ und treten Sie dem Server bei!
-
-📜 Serverinformationen:
-- Serveradresse (IP): Srino.net
-- Servername: Srino Network
-- Empfohlene Minecraft-Version: 1.21.4
+🌎 Serveradresse (IP): Srino.net<br>
+🏷️ Servername: Srino Network<br>
+🚀 Empfohlene Minecraft-Version: 1.21.4<br>
 <br>
 
 ### Bedrock - Edition
+🌎 Serveradresse (IP): Srino.net<br>
+🌎 Server-Port: 19132<br>
+🏷️ Servername: Srino.net<br>
+🚀 Empfohlene Minecraft-Version: Neuste Version
 
-📱Telefon/Mobil: https://youtu.be/hTYNVb4BPaE<br>
-🎮 Xbox/Playstation: https://youtu.be/q9vboZUxFog<br>
-🕹️ Nintendo Switch: https://youtu.be/aC9ujs5CIOo<br>
-
-📜 Serverinformationen:
-- Serveradresse (IP): Srino.net
-- Server-Port: 19132
-- Servername: Srino.net
-- Empfohlene Minecraft-Version: Neuste Version
+Falls du Hilfe beim beitreten benötigst, kannst du dich im Internet informieren,<br>
+oder ein Support Ticket auf unserem Discord-Server öffnen. 
