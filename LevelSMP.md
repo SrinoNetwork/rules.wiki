@@ -1,4 +1,4 @@
-<p align="center"><img width="256" height="256" alt="srinologo" src="https://github.com/user-attachments/assets/90911e6b-4c49-4413-a45e-fa758d58a183" /></p>
+<img width="1024" height="670" alt="minecraft_title2222" src="https://github.com/user-attachments/assets/9f4e6756-68ff-4e7e-81f7-a31a18bce408" />
 
 ## Willkommen zu LevelSMP!
 
