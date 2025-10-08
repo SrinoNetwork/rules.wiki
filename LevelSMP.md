@@ -2,7 +2,7 @@
 
 ## Willkommen zu LevelSMP!
 
-Ein klassischer SMP Modus aber mit einem kleinem Twist!
+Ein klassischer SMP Modus aber mit einem kleinem Twist!<br>
 Viele einzigartige Features machen den Modus zu dem was er ist.
 
 Diese Page erklärt dir alle Konzepte der **LevelSMP Season 4**!
