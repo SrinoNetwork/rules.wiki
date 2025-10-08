@@ -18,24 +18,3 @@ Sodas du immer die besten und neuesten Micraft Features erleben und ausprobieren
 Da wir fast alle unserer __Plugins__ selbst coden, kannst du dich auf viele einzigartige Features freuen.<br>
 Darunter zählen auch eigene Konzepte wie beispielsweise das von unserem [LevelSMP](https://github.com/SrinoNetwork/rules/wiki/LevelSMP) Gamemode.<br><br>
 Unser __Support-Team__ sehr engagiert und bietet dir qualitativen Support fast rund um die Uhr.
-<br>
-<br>
-## Wie joine ich? 
-Auf unser Netzwerk kannst du mit der Java sowie mit der Bedrock Edition beitreten. 
-
-### Java - Edition
-🌎 Serveradresse (IP): `Srino.net`<br>
-🏷️ Servername: `Srino Network`<br>
-🚀 Empfohlene Minecraft-Version: `1.21.4`<br>
-<br>
-
-### Bedrock - Edition
-🌎 Serveradresse (IP): `Srino.net`<br>
-🌎 Server-Port: `19132`<br>
-🏷️ Servername: `Srino.net`<br>
-🚀 Empfohlene Minecraft-Version: `Neuste Version`
-<br>
-<br>
-<br>
-Falls du Hilfe beim beitreten benötigst, kannst du dich im Internet informieren,<br>
-oder ein Support Ticket auf unserem Discord-Server öffnen. 
