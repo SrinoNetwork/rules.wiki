@@ -7,6 +7,8 @@ Für alle 10 Level kriegst du hier ein Herz.
 
 Diese Page erklärt dir alle Konzepte der **LevelSMP Season 4**!
 
+<br>
+
 ## Was ist SRINO.NET?
 SRINO.NET ist ein __Minecraft Netzwerk__ mit verschiedenen Gamemodes.<br>
 Wir bieten dir ein tolles Spielerlebnis und guten Support.<br><br>
