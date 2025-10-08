@@ -1,13 +1,11 @@
+<p align="center"><img width="256" height="256" alt="srinologo" src="https://github.com/user-attachments/assets/90911e6b-4c49-4413-a45e-fa758d58a183" /></p>
+
 ## Willkommen zu LevelSMP!
 
 Ein klassischer SMP Modus aber mit einem kleinem Twist!
 Für alle 10 Level kriegst du hier ein Herz.
 
 Diese Page erklärt dir alle Konzepte der **LevelSMP Season 4**!
-
-
-<p align="center"><img width="256" height="256" alt="srinologo" src="https://github.com/user-attachments/assets/90911e6b-4c49-4413-a45e-fa758d58a183" /></p>
-
 
 ## Was ist SRINO.NET?
 SRINO.NET ist ein __Minecraft Netzwerk__ mit verschiedenen Gamemodes.<br>
